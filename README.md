@@ -6,18 +6,16 @@
 
 ## 🖥️ Preview
 
-[![Fintrack Preview](https://via.placeholder.com/900x450/0e0e10/c8f542?text=Clique+para+acessar+o+projeto)](https://seu-usuario.github.io/fintrack)
+[![Fintrack Preview](https://via.placeholder.com/900x450/0e0e10/c8f542?text=Clique+para+acessar+o+projeto)](https://fin-track-ten-dun.vercel.app/)
 
 <div align="center">
 
-🔗 **[Acessar projeto online](https://seu-usuario.github.io/fintrack)**
+🔗 **[Acessar projeto online](https://fin-track-ten-dun.vercel.app/)**
 
-[![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-222222?style=for-the-badge&logo=github&logoColor=white)](https://seu-usuario.github.io/fintrack)
-[![Status](https://img.shields.io/badge/Status-Online-c8f542?style=for-the-badge)](https://seu-usuario.github.io/fintrack)
+[![Deploy](https://img.shields.io/badge/Deploy-Vercel-222222?style=for-the-badge&logo=vercel&logoColor=white)](https://fin-track-ten-dun.vercel.app/)
+[![Status](https://img.shields.io/badge/Status-Online-c8f542?style=for-the-badge)](https://fin-track-ten-dun.vercel.app/)
 
 </div>
-
-> _Substitua `seu-usuario` e os links pela sua URL de deploy real (GitHub Pages, Vercel, Netlify, etc.) e troque a imagem por um screenshot do projeto._
 
 <br>
 
@@ -42,27 +40,29 @@
 | HTML5 | — | Estrutura semântica da página |
 | CSS3 | — | Estilização, Grid Layout e responsividade |
 | JavaScript ES6+ | — | Lógica, CRUD e manipulação do DOM |
-| [Chart.js](https://www.chartjs.org/) | 4.4.1 | Gráfico de rosca por categoria |
+| Chart.js | 4.4.1 | Gráfico de rosca por categoria |
 | Google Fonts | — | Tipografia (Syne + DM Mono) |
 
-> Nenhum framework foi utilizado. Projeto 100% vanilla.
+> Nenhum framework foi utilizado. Projeto 100% **Vanilla JavaScript**.
 
 <br>
 
 ## 📁 Estrutura do Projeto
 
 ```
+
 fintrack/
-├── index.html          ← Estrutura e marcação da página
+├── index.html
 ├── css/
-│   └── style.css       ← Todos os estilos e variáveis CSS
+│   └── style.css
 ├── js/
-│   ├── data.js         ← Categorias, localStorage e utilitários
-│   ├── chart.js        ← Inicialização e atualização do gráfico
-│   ├── ui.js           ← Renderização da tabela e formulário
-│   └── app.js          ← Lógica principal: CRUD e eventos
+│   ├── data.js
+│   ├── chart.js
+│   ├── ui.js
+│   └── app.js
 └── README.md
-```
+
+````
 
 <br>
 
@@ -70,107 +70,119 @@ fintrack/
 
 ### Pré-requisitos
 
-- [VS Code](https://code.visualstudio.com/) instalado
-- Extensão **Live Server** (Ritwick Dey) — instale pela aba de extensões (`Ctrl+Shift+X`)
+- VS Code instalado
+- Extensão **Live Server** (Ritwick Dey)
 
 ### Passo a passo
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/seu-usuario/fintrack.git
+git clone https://github.com/Tha1s24/FinTrack.git
 
 # 2. Acesse a pasta do projeto
-cd fintrack
+cd FinTrack
 
 # 3. Abra no VS Code
 code .
+````
+
+Depois:
+
+1. Clique com botão direito em `index.html`
+2. Clique em **Open with Live Server**
+
+O projeto abrirá em:
+
+```
+http://127.0.0.1:5500
 ```
 
-Após abrir no VS Code:
-1. Clique com o botão direito no arquivo `index.html`
-2. Selecione **"Open with Live Server"**
-3. O projeto abrirá automaticamente em `http://127.0.0.1:5500`
+<br>
 
-### Alternativa via terminal (requer Node.js)
+### Alternativa via terminal (Node.js)
 
 ```bash
-# Instalar o servidor HTTP globalmente (apenas uma vez)
 npm install -g http-server
-
-# Iniciar o servidor na pasta do projeto
 http-server -p 3000 -o
 ```
 
-Ou sem instalar nada:
+ou
 
 ```bash
 npx serve .
 ```
 
-> ⚠️ **Não abra o `index.html` diretamente pelo explorador de arquivos.** O Chart.js é carregado via CDN e pode ser bloqueado pelo navegador sem um servidor local.
-
 <br>
 
-## 📦 Dependências Externas (via CDN)
-
-Não é necessário instalar nada com `npm`. As dependências são carregadas automaticamente pelo `index.html`:
+## 📦 Dependências Externas (CDN)
 
 ```html
-<!-- Chart.js -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 
-<!-- Google Fonts: Syne + DM Mono -->
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
 ```
 
 <br>
 
-## 🗂️ Categorias Disponíveis
+## 🗂️ Categorias
 
-| Tipo | Categorias |
-|---|---|
-| 💚 Receita | Salário, Freelance, Investimentos, Outros |
+| Tipo       | Categorias                                                                    |
+| ---------- | ----------------------------------------------------------------------------- |
+| 💚 Receita | Salário, Freelance, Investimentos, Outros                                     |
 | 🔴 Despesa | Moradia, Alimentação, Transporte, Saúde, Educação, Lazer, Assinaturas, Outros |
 
 <br>
 
 ## 🔮 Melhorias Futuras
 
-- [ ] Exportar relatório em PDF ou CSV
-- [ ] Metas de economia mensais
-- [ ] Modo claro / escuro alternável
-- [ ] Gráfico de evolução mensal (linha)
-- [ ] Suporte a múltiplas contas
-- [ ] Integração com API REST (back-end)
+* [ ] Exportar relatório em PDF ou CSV
+* [ ] Metas de economia mensais
+* [ ] Modo claro / escuro
+* [ ] Gráfico de evolução mensal
+* [ ] Suporte a múltiplas contas
+* [ ] Integração com API (back-end)
 
 <br>
 
 ## 👨‍💻 Desenvolvido por
 
 <table>
-  <tr>
-    <td align="center">
-      <b>Seu Nome Aqui</b>
-      <br><br>
-      <a href="https://github.com/seu-usuario">
-        <img src="https://img.shields.io/badge/GitHub-seu--usuario-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-      </a>
-      <br><br>
-      <a href="https://linkedin.com/in/seu-usuario">
-        <img src="https://img.shields.io/badge/LinkedIn-seu--usuario-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-      </a>
-    </td>
-  </tr>
+<tr>
+<td align="center">
+
+**Thaís Vitória Ferraz Rangel**
+
+<br>
+
+<a href="https://github.com/Tha1s24">
+<img src="https://img.shields.io/badge/GitHub-Tha1s24-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/thais-vitória-ferraz-rangel">
+<img src="https://img.shields.io/badge/LinkedIn-Thaís%20Rangel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
+</td>
+</tr>
 </table>
 
 <br>
 
 ## 📄 Licença
 
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+Este projeto está sob a licença **MIT**.
+Veja o arquivo `LICENSE` para mais detalhes.
 
 ---
 
 <p align="center">
-  Feito com 💚 e JavaScript puro
+Feito com 💚 e JavaScript puro
 </p>
+```
+
+
+
+
+
